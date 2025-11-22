@@ -1,0 +1,23 @@
+# FastAPI and server
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+
+# Database
+aiosqlite==0.20.0
+
+# Pydantic
+pydantic==2.6.1
+pydantic-settings==2.1.0
+
+# Claude API
+anthropic>=0.40.0
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Image handling
+Pillow==10.2.0
+
+# CORS
+starlette==0.36.3
